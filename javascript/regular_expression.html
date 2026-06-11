@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+
+
+        let email = prompt("Enter Your Email");
+        let emailpattern = /^[A-Za-z0-9]+\@(gmail|outlook|yahoo|hotmail)+\.(com)$/;
+        let checkmail = emailpattern.test (email);
+        let password = prompt("Enter Your Password");
+        let passwordpattern = /^[A-Za-z]{5}(-|_|#|@)[0-9]{3}$/;
+
+        let checkpassword = passwordpattern.test (password);
+
+        document.write(`<h1>${checkmail + `<br>` + checkpassword}</h1>`);
+
+
+        //  let number = prompt("Enter Your numbwer");
+        // let  numberpattern = /^[0-9]{11}$/;
+        //  let checknumder = numberpattern.test (number);
+       
+        // document.write(`<h1>${checknumder}</h1>`);
+
+        // let cnic = prompt("enter your cnic")
+        // let cnicpattern =/^$/;
+
+
+    </script>
+
+
+</body>
+</html>

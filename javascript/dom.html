@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<h1 id="heading"> Welcome students</h1>
+
+<p id="text">this a Dom example</p>
+
+<button onclick="changeContent()">Click here</button>
+<button onclick="addItem()">Add Text</button>
+<button onclick="removetext()">Remove Text</button>
+
+
+<div id="box"></div>
+
+
+</body>
+
+<script>
+
+    function changeContent(){
+        document.getElementById("heading").innerHTML = "Dom is Working";
+        document.getElementById("heading").style.color = 'Red';
+        document.getElementById("heading").style.fontSize = '50px';
+    }
+
+
+    function addItem(){
+        var newpara = document.createElement("p");
+        newpara.innerHTML = "New Paragraph Added using Dom";
+        document.getElementById("box").appendChild(newpara);
+        
+    }
+
+    function removetext(){
+        document.getElementById("text").remove();
+    }
+
+</script>
+
+</html>
